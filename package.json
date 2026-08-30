@@ -1,0 +1,20 @@
+{
+  "name": "discord-mute-role-bot",
+  "version": "1.0.0",
+  "description": "A Docker-ready Discord bot that keeps a mute-role overwrite synchronized across every channel.",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "invite": "node src/invite.js",
+    "test": "node --test",
+    "check": "node --check src/index.js && node --check src/commands.js && node --check src/config-store.js && node --check src/mute-policy.js && node --check src/reconciler.js && node --check src/invite.js && node --test"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "discord.js": "14.27.0"
+  },
+  "license": "MIT"
+}
